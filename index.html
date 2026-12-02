@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joas METTE · Ingénieur informaticien</title>
+<meta name="description" content="Joas METTE, ingénieur informaticien à Bangui : bases de données, systèmes et réseaux, données sensibles.">
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --text: #1d2228;
+    --muted: #5b6470;
+    --line: #e3e3de;
+    --accent: #1f3a5f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171b; --text: #e6e8eb; --muted: #9aa3ad; --line: #2a2f36; --accent: #8fb0d8; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  header { display: flex; gap: 24px; align-items: center; margin-bottom: 40px; }
+  .photo {
+    width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+    border: 1px solid var(--line);
+  }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .role { margin: 0; color: var(--muted); }
+  .links { margin-top: 8px; font-size: 15px; }
+  .links a { margin-right: 16px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+    margin: 44px 0 16px; padding-bottom: 8px; border-bottom: 1px solid var(--line);
+  }
+  p { margin: 0 0 12px; }
+  .grid { display: grid; grid-template-columns: 170px 1fr; gap: 6px 20px; }
+  .grid dt { color: var(--muted); font-size: 15px; }
+  .grid dd { margin: 0 0 10px; }
+  .item { margin-bottom: 20px; }
+  .item .when { color: var(--muted); font-size: 14px; }
+  .item h3 { font-size: 16px; margin: 2px 0; }
+  .item .org { color: var(--muted); }
+  .item p { margin-top: 4px; font-size: 15px; }
+  .tag {
+    display: inline-block; font-size: 12px; padding: 1px 8px; border: 1px solid var(--line);
+    border-radius: 10px; color: var(--muted); margin-left: 6px; vertical-align: 2px;
+  }
+  ul { padding-left: 18px; margin: 0; }
+  li { margin-bottom: 6px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 560px) {
+    header { flex-direction: column; align-items: flex-start; }
+    .grid { grid-template-columns: 1fr; }
+    .grid dd { margin-bottom: 14px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img class="photo" src="photo.jpg" alt="Photo de Joas METTE" onerror="this.remove()">
+  <div>
+    <h1>Joas METTE</h1>
+    <p class="role">Ingénieur informaticien · Bases de données, systèmes et réseaux · Bangui, RCA</p>
+    <div class="links">
+      <a href="mailto:hildovjoasmette5@gmail.com">hildovjoasmette5@gmail.com</a>
+      <a href="https://github.com/joasmette">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <h2>Profil</h2>
+  <p>Je conçois et j'administre des bases de données et des systèmes d'information depuis 2017, le plus souvent dans des contextes où les données sont sensibles : dossiers de patients chez MSF, fichiers électoraux à l'Autorité Nationale des Élections, données de la dette publique au Ministère des Finances, et aujourd'hui production des passeports centrafricains à la SEDOSEC.</p>
+  <p>J'enseigne aussi les bases de données, les réseaux, la programmation, les systèmes d'exploitation et l'algorithmique. Je travaille en ce moment sur les systèmes RAG, qui permettent d'interroger des documents internes avec un modèle de langage, en local.</p>
+</section>
+
+<section>
+  <h2>Compétences</h2>
+  <dl class="grid">
+    <dt>Bases de données</dt><dd>SQL Server, MySQL / MariaDB, Access · modélisation Merise et UML</dd>
+    <dt>Développement</dt><dd>Python, C++, JavaScript / React, PHP / Laravel, VB.NET, Visual Basic</dd>
+    <dt>Systèmes et réseaux</dt><dd>Windows, Linux · TCP/IP, modèle OSI · switchs, routeurs, points d'accès</dd>
+    <dt>Sécurité</dt><dd>Gestion des comptes et des droits d'accès, bonnes pratiques, données biométriques</dd>
+    <dt>IA</dt><dd>RAG (Retrieval-Augmented Generation), en cours d'approfondissement</dd>
+    <dt>Langues</dt><dd>Français (professionnel), anglais (intermédiaire), sango (langue maternelle)</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Expérience</h2>
+
+  <div class="item">
+    <div class="when">2025 – aujourd'hui</div>
+    <h3>Responsable de la production des passeports</h3>
+    <div class="org">SEDOSEC, Bangui</div>
+  </div>
+
+  <div class="item">
+    <div class="when">2024 – aujourd'hui</div>
+    <h3>Enseignant en informatique</h3>
+    <div class="org">ONI-ITIM, Collège de Paris, BSFT, SUGESA</div>
+    <p>Bases de données, réseaux, programmation, systèmes d'exploitation, algorithmique.</p>
+  </div>
+
+  <div class="item">
+    <div class="when">Février – octobre 2024</div>
+    <h3>Responsable base de données</h3>
+    <div class="org">Direction de la Dette et du Portefeuille de l'État, Ministère des Finances et du Budget</div>
+  </div>
+
+  <div class="item">
+    <div class="when">2020, 2023, aujourd'hui</div>
+    <h3>Technicien, superviseur puis consultant électoral</h3>
+    <div class="org">Autorité Nationale des Élections (ANE)</div>
+    <p>Installation des kits informatiques d'enrôlement, formation et supervision des agents, sauvegarde des données, production des cartes d'électeur, mise en place de l'application de gestion du référendum (2023).</p>
+  </div>
+
+  <div class="item">
+    <div class="when">Décembre 2020 – juin 2021</div>
+    <h3>Gestionnaire de base de données</h3>
+    <div class="org">Médecins Sans Frontières</div>
+    <p>Saisie et mise à jour des dossiers de patients VIH/TB, statistiques en temps réel, analyse des tendances et rapports quotidiens.</p>
+  </div>
+
+  <div class="item">
+    <div class="when">2017 – 2020</div>
+    <h3>ICT, logistique et finance</h3>
+    <div class="org">Conseil Norvégien pour les Réfugiés (NRC)</div>
+    <p>Opérations informatiques à Ndélé (postes, comptes, réseau, maintenance), opérateur radio, numérisation et archivage des pièces comptables pour l'audit, suivi des achats et des stocks.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Projets</h2>
+
+  <div class="item">
+    <h3>Assistant documentaire RAG <span class="tag">en cours</span></h3>
+    <p>Un assistant qui répond aux questions à partir d'un ensemble de documents, entièrement en local, sans envoyer de données à un service externe.</p>
+  </div>
+
+  <div class="item">
+    <div class="when">2020</div>
+    <h3>Base de données des produits pharmaceutiques</h3>
+    <div class="org">Pharmacie du Peuple, Bangui</div>
+  </div>
+
+  <div class="item">
+    <div class="when">2018</div>
+    <h3>Gestion du parc informatique</h3>
+    <div class="org">CFPI-ONI · Visual Basic 6, SQL Server</div>
+  </div>
+
+  <div class="item">
+    <div class="when">2018</div>
+    <h3>Gestion des archives numériques</h3>
+    <div class="org">ONI · Java, Visual Basic 6, SQL Server</div>
+  </div>
+
+  <div class="item">
+    <div class="when">2017 – 2018</div>
+    <h3>Gestion des médicaments</h3>
+    <div class="org">Pharmacie du Peuple · Visual Basic 6, SQL Server, WinDev, Crystal Reports</div>
+  </div>
+</section>
+
+<section>
+  <h2>Formation et certifications</h2>
+  <ul>
+    <li>Master en technologie des bases de données, IPMC University, Accra (Ghana), 2022</li>
+    <li>Licence en informatique de gestion, New-Tech Institut, Bangui, 2018</li>
+    <li>DUT en informatique, CFPI-ONI, Bangui, 2017</li>
+    <li>BTS en informatique de gestion des entreprises, Université de Bangui, 2017</li>
+    <li>Gestion des données biométriques, Vilnius (Lituanie), 2024</li>
+    <li>Cybersécurité, NCC (Londres) et IPMC (Accra), 2022</li>
+    <li>Networking and Security Fundamentals, Improtech, Accra, 2022</li>
+  </ul>
+</section>
+
+<footer>
+  Joas METTE · <a href="mailto:hildovjoasmette5@gmail.com">hildovjoasmette5@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
