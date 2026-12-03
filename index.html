@@ -78,7 +78,7 @@
 <section>
   <h2>Profil</h2>
   <p>Je conçois et j'administre des bases de données et des systèmes d'information depuis 2017, le plus souvent dans des contextes où les données sont sensibles : dossiers de patients chez MSF, fichiers électoraux à l'Autorité Nationale des Élections, données de la dette publique au Ministère des Finances, et aujourd'hui production des passeports centrafricains à la SEDOSEC.</p>
-  <p>J'enseigne aussi les bases de données, les réseaux, la programmation, les systèmes d'exploitation et l'algorithmique. Je travaille en ce moment sur les systèmes RAG, qui permettent d'interroger des documents internes avec un modèle de langage, en local.</p>
+  <p>J'enseigne aussi les bases de données, les réseaux, la programmation, les systèmes d'exploitation et l'algorithmique. Je conçois aussi des systèmes RAG, qui permettent d'interroger des documents avec un modèle de langage exécuté en local, sans que les données quittent l'infrastructure.</p>
 </section>
 
 <section>
@@ -88,7 +88,8 @@
     <dt>Développement</dt><dd>Python, C++, JavaScript / React, PHP / Laravel, VB.NET, Visual Basic</dd>
     <dt>Systèmes et réseaux</dt><dd>Windows, Linux · TCP/IP, modèle OSI · switchs, routeurs, points d'accès</dd>
     <dt>Sécurité</dt><dd>Gestion des comptes et des droits d'accès, bonnes pratiques, données biométriques</dd>
-    <dt>IA</dt><dd>RAG (Retrieval-Augmented Generation), en cours d'approfondissement</dd>
+    <dt>IA</dt><dd>RAG (Retrieval-Augmented Generation) : recherche hybride BM25 + embeddings, LLM locaux (Ollama), évaluation</dd>
+    <dt>Architecture</dt><dd>Ports et adaptateurs, injection de dépendances, ADR, tests automatisés</dd>
     <dt>Langues</dt><dd>Français (professionnel), anglais (intermédiaire), sango (langue maternelle)</dd>
   </dl>
 </section>
@@ -141,8 +142,18 @@
   <h2>Projets</h2>
 
   <div class="item">
-    <h3>Assistant documentaire RAG <span class="tag">en cours</span></h3>
-    <p>Un assistant qui répond aux questions à partir d'un ensemble de documents, entièrement en local, sans envoyer de données à un service externe.</p>
+    <div class="when">2026</div>
+    <h3>Assistant documentaire : dette publique</h3>
+    <div class="org">Python · Ollama (qwen2.5, bge-m3) · BM25 · NumPy · Flask · pytest</div>
+    <p>Répond en français aux questions sur le rapport public de gestion de la dette de la RCA, en citant la page de chaque chiffre, et refuse de répondre quand l'information est absente. Exécution 100 % locale. Recherche hybride avec fusion RRF, architecture en ports et adaptateurs documentée par des ADR. Évaluation : bonne page retrouvée 15/15, bon chiffre 14/15.</p>
+    <p><a href="https://github.com/joasmette/assistant-dette-rag">Code source</a> · <a href="rag-dette.html">Démonstration</a></p>
+  </div>
+
+  <div class="item">
+    <div class="when">2026</div>
+    <h3>Générateur de bordereaux de production de passeports <span class="tag">code non public</span></h3>
+    <div class="org">SEDOSEC · Electron, JavaScript, ExcelJS</div>
+    <p>Application de bureau 100 % locale : import des exports CSV, sélection des lots, génération des bordereaux (Excel, PDF, impression), journal d'archivage. Licence par poste signée (HMAC) et mot de passe administrateur haché (PBKDF2). Outil interne : le code n'est pas publié.</p>
   </div>
 
   <div class="item">

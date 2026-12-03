@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assistant documentaire · Dette publique de la RCA · Démonstration</title>
+<style>
+:root{--encre:#1b1f24;--doux:#5c6570;--trait:#dcd8cf;--fond:#fbfaf7;--carte:#ffffff;
+      --accent:#1f3a5f;--accent-clair:#e9eef4;--surligne:#fbe9a6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);
+     font:18px/1.65 "Times New Roman",Times,serif;-webkit-font-smoothing:antialiased}
+main{max-width:800px;margin:0 auto;padding:56px 28px 72px}
+p,blockquote{text-align:justify;hyphens:auto}
+header{border-bottom:2px solid var(--accent);padding-bottom:22px;margin-bottom:28px}
+.surtitre{font-variant:small-caps;letter-spacing:.06em;color:var(--accent);margin:0 0 6px;font-size:17px}
+h1{font-size:36px;line-height:1.2;margin:0 0 12px;font-weight:700}
+.chapo{color:var(--doux);margin:0}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:26px 0 8px}
+.chiffre{background:var(--carte);border:1px solid var(--trait);border-radius:6px;padding:12px 14px;text-align:center}
+.chiffre b{display:block;font-size:26px;color:var(--accent);line-height:1.2}
+.chiffre span{font-size:14.5px;color:var(--doux);line-height:1.3;display:block;margin-top:4px}
+.methode{font-size:16px;color:var(--doux);margin-top:14px}
+.qr{background:var(--carte);border:1px solid var(--trait);border-left:4px solid var(--accent);
+    border-radius:6px;padding:20px 24px;margin:0 0 18px}
+.qr.refus{border-left-color:#8a8f96}
+.num{margin:0;font-variant:small-caps;letter-spacing:.05em;color:var(--doux);font-size:15px;text-align:left}
+h3{font-size:21px;line-height:1.35;margin:2px 0 12px}
+.reponse{background:var(--accent-clair);border-radius:4px;padding:12px 16px}
+.refus .reponse{background:#f1f1ef}
+.etiquette{display:block;font-size:14px;font-variant:small-caps;letter-spacing:.05em;color:var(--accent);margin-bottom:2px}
+.refus .etiquette{color:#6b7078}
+.reponse p{margin:0}
+.cite{display:inline-block;font-size:13.5px;line-height:1.4;padding:0 7px;margin-left:3px;border-radius:10px;
+      background:var(--accent);color:#fff;vertical-align:1px;white-space:nowrap}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--accent);font-size:16px}
+blockquote{margin:8px 0 0;padding:10px 14px;border-left:3px solid var(--trait);color:#3b4148;font-size:16.5px;background:#fcfcfa}
+mark{background:var(--surligne);padding:0 2px}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--trait);font-size:15.5px;color:var(--doux)}
+a{color:var(--accent)}
+@media (max-width:640px){
+  body{font-size:17px} h1{font-size:29px} main{padding:36px 18px 56px}
+  .chiffres{grid-template-columns:repeat(2,1fr)} .qr{padding:16px 16px}
+  p,blockquote{text-align:left}
+}
+</style></head><body><main>
+<header>
+  <p class="surtitre">Démonstration</p>
+  <h1>Assistant documentaire : dette publique</h1>
+  <p class="chapo">Des réponses en langage naturel tirées du <em>Rapport de gestion de la dette 2025</em>
+  de la République centrafricaine (document public du Ministère des Finances et du Budget). Chaque chiffre
+  renvoie à la page du rapport d'où il provient. Quand l'information n'y figure pas, l'assistant le dit.</p>
+  <div class="chiffres">
+    <div class="chiffre"><b>15/15</b><span>bonne page retrouvée</span></div>
+    <div class="chiffre"><b>14/15</b><span>bon chiffre dans la réponse</span></div>
+    <div class="chiffre"><b>1/1</b><span>refus hors sujet</span></div>
+    <div class="chiffre"><b>100&nbsp;%</b><span>local, aucune donnée envoyée</span></div>
+  </div>
+  <p class="methode">Réponses produites le 03/12/2026, sans retouche. Recherche hybride (mots-clés et sens), modèle de langage
+  qwen2.5:3b exécuté sur un ordinateur portable. Les résultats chiffrés proviennent
+  du jeu d'évaluation du projet. <a href="https://github.com/joasmette/assistant-dette-rag">Code source et architecture</a>.</p>
+</header>
+<article class="qr">
+  <p class="num">Question 1</p>
+  <h3>Quel est le stock de la dette publique à fin 2025 ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse</span>
+  <p>Le stock de la dette publique à fin 2025 s&#x27;élève à 1 091,04 Mds FCFA. <span class="cite">p.&nbsp;53</span></p></div>
+  <details><summary>Extrait cité : RAPPORT DE GESTION DETTE RCA (22092026).pdf, page 53</summary>
+<blockquote>53 Rapport de Gestion de la Dette 2025 L’exercice 2025 confirme l’importance d’une gestion prudente et rigoureuse de la dette publique dans le financement des priorités économiques et sociales de la République centrafricaine. Au cours de l’année, le Gouvernement a poursuivi la mobilisation des ressources nécessaires au financement de l’État, notamment à travers le marché régional des titres publics et les financements extérieurs, tout en renforçant progressivement les outils, les procédures et les capacités institutionnelles de gestion de la dette. À fin décembre 2025, le stock de la dette publique s’établit à <mark>1 091,04</mark> Mds de FCFA, dont 926,26 Mds de FCFA d’encours hors arriérés et 164,78 Mds de FCFA d’arriérés. Le taux d’endettement atteint 60,44 % du PIB, demeurant inférieur au seuil communautaire de 70 %.</blockquote></details>
+</article>
+<article class="qr">
+  <p class="num">Question 2</p>
+  <h3>Quel est le taux d&#x27;endettement en pourcentage du PIB en 2025 ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse</span>
+  <p>Le taux d&#x27;endettement en pourcentage du PIB en 2025 est de 60,44% <span class="cite">p.&nbsp;29</span>.</p></div>
+  <details><summary>Extrait cité : RAPPORT DE GESTION DETTE RCA (22092026).pdf, page 29</summary>
+<blockquote>mentation d u volume des émissions de Titres Publics, au décaissement du FMI dans le cadre du programme FEC ainsi qu’au décaissement du prêt de l’AFD. Le taux d&#x27;endettement nominal s&#x27;établit à <mark>60,44</mark>% du PIB (29,31% pour la dette extérieure et 31,13% pour la dette intérieure) en deçà de la norme communautaire de 70% fixée dans la zone CEMAC mais en hausse par rapport à 2024 (58,60%). En valeur actualisée, le taux d&#x27;endettement est à 55,29% du PIB soit un montant estimé à 998,17 Mds FCFA, sur la base du PIB nominal 2025 de 1 805,3 Mds FCFA.</blockquote></details>
+</article>
+<article class="qr">
+  <p class="num">Question 3</p>
+  <h3>Combien l&#x27;État a-t-il payé en intérêts sur la dette en 2025 ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse</span>
+  <p>L&#x27;État a payé en intérêts sur la dette 21,54 Mds FCFA en 2025. <span class="cite">p.&nbsp;25</span></p></div>
+  <details><summary>Extrait cité : RAPPORT DE GESTION DETTE RCA (22092026).pdf, page 25</summary>
+<blockquote>25 Rapport de Gestion de la Dette 2025 Graphique 4: Situation des règlements au 31 décembre 2025 par créanciers Source : DDPE — Ministère des Finances et du Budget, RCA 3.2- Règlements de la dette Les règlements de la dette correspondent aux paiements effectifs réalisés par l’État au titre du remboursement du principal et du paiement d’intérêts conformément aux échéances contractuelles. Le montant global des règlements effectués au titre de l’exercice 2025 s’élève à 86,73 Mds FCFA contre 91,68 Mds FCFA prévus, soit un taux d’exécution de 94,60% réparti comme suit : • 65,19 Mds FCFA en principal, • <mark>21,54</mark> Mds FCFA en intérêts. Les règlements courants totalisent 86,52 Mds FCFA, tandis que les règlements d’arriérés s’élèvent à 0,21 Md FCFA. La dette intérieure représente 57,73 % du total des paiements effectifs, contre 42,27 % pour la dette extérieure.</blockquote></details>
+</article>
+<article class="qr">
+  <p class="num">Question 4</p>
+  <h3>Quel nouvel emprunt a été signé avec l&#x27;Agence Française de Développement ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse</span>
+  <p>Un nouvel emprunt d&#x27;un montant de 25 000 000 Euros (16,40 Mds FCFA) avec l&#x27;Agence Française de Développement (AFD) a été signé le 21 octobre 2025. <span class="cite">p.&nbsp;18</span></p></div>
+  <details><summary>Extrait cité : RAPPORT DE GESTION DETTE RCA (22092026).pdf, page 18</summary>
+<blockquote>18 Rapport de Gestion de la Dette 2025 2.1- Nouveaux emprunts extérieurs Dans l’objectif de combler ses besoins de financement, le Gouvernement a signé une convention d’emprunt d’un montant de <mark>25 000 000</mark> Euros (<mark>16,40</mark> Mds FCFA) avec l’Agence Française de Développement (AFD) pour une maturité de 15 ans le 21 octobre 2025. 2.2- Décaissements sur emprunts extérieurs En 2025, le montant global des tirages sur emprunts extérieurs s’élève à 48,57 Mds FCFA contre 7,45 Mds FCFA en 2024. Ils proviennent notamment de : FMI-FEC (34,92 Mds FCFA), l’Arabie Saoudite (2 ,44 Mds FCFA), l’AFD (9,84 Mds FCFA), FIDA (1,2 Md FCFA) et la BADEA (0,17 Md FCFA). Cette hausse est due au reclassement du FMI -FEC dans la dette extérieure.</blockquote></details>
+</article>
+<article class="qr">
+  <p class="num">Question 5</p>
+  <h3>Quel est le niveau de risque de surendettement de la RCA ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse</span>
+  <p>Le niveau de risque de surendettement de la RCA est élevé, selon les résultats de l&#x27;Analyse de viabilité de la dette (AVD) réalisée selon le Cadre de viabilité de la dette pour les pays à faible revenu (CVD-PFR). Cette appréciation est basée sur des dépassements de certains seuils de viabilité et la forte sensibilité du portefeuille aux chocs macroéconomiques et financiers, notamment au niveau des indicateurs de liquidité liés au service de la dette. <span class="cite">p.&nbsp;46</span></p></div>
+  <details><summary>Extrait cité : RAPPORT DE GESTION DETTE RCA (22092026).pdf, page 46</summary>
+<blockquote>46 Rapport de Gestion de la Dette 2025 6.1- Les Indicateurs de viabilité de la dette extérieure et publique Les résultats de l’Analyse de viabilité de la dette (AVD), réalisée selon le Cadre de viabilité de la dette pour les pays à faible revenu (CVD -PFR), indiquent que la dette publique de la RCA demeure soutenable dans le scénario de référence, mais présente un risque élevé de surendettement. Cette appréciation s’explique par des dépassements de certains seuils de viabilité et par la forte sensibilité du portefeuille aux chocs macroéconomiques et financiers, notamment au niveau des indicateurs de liquidité liés au service de la dette. Malgré ces vulnérabilités, la trajectoire projetée de plusieurs indicateurs s’améliore progressivement à moyen et long termes, sous réserve de la mise en œuvre des politiques budgétaires et de financement retenues.</blockquote></details>
+</article>
+<article class="qr refus">
+  <p class="num">Question 6</p>
+  <h3>Qui a remporté la Coupe du monde de football 2022 ?</h3>
+  <div class="reponse"><span class="etiquette">Réponse : information absente des documents</span>
+  <p>Je ne trouve pas cette information dans les documents disponibles.</p></div>
+  
+</article>
+<footer>Démonstration personnelle de Joas METTE · <a href="https://joasmette.github.io">joasmette.github.io</a>.
+Ce n'est pas un service officiel du Ministère.</footer>
+</main></body></html>
