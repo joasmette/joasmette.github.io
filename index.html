@@ -140,7 +140,8 @@
     <div class="liens">
       <a href="mailto:hildovjoasmette5@gmail.com">hildovjoasmette5@gmail.com</a>
       <a href="https://github.com/joasmette">GitHub</a>
-      <a href="rag-dette.html">Démonstration</a>
+      <a href="rag-dette.html">Assistant RAG</a>
+      <a href="gestion-hoteliere.html">Gestion hôtelière</a>
     </div>
   </div>
 </header>
@@ -158,7 +159,7 @@
     <dt>Développement logiciel</dt><dd>Analyse et conception (UML, Merise), architecture en couches, code maintenable et testé (pytest), suivi des versions sur GitHub</dd>
     <dt>Langages</dt><dd>Python, JavaScript, C++, PHP, VB.NET, Visual Basic, SQL</dd>
     <dt>Applications</dt><dd>Web : JavaScript (Node.js, React), Flask, Laravel · Bureau : Electron, VB.NET, WinDev · Documents : Excel et PDF générés (ExcelJS, Crystal Reports)</dd>
-    <dt>Bases de données</dt><dd>SQL Server, MySQL / MariaDB, Access · modélisation et administration</dd>
+    <dt>Bases de données</dt><dd>PostgreSQL, SQL Server, MySQL / MariaDB, Access · modélisation, contraintes, déclencheurs, accès simultanés, administration</dd>
     <dt>IA appliquée</dt><dd>RAG (Retrieval-Augmented Generation) : recherche hybride BM25 et embeddings, modèles locaux (Ollama), évaluation chiffrée</dd>
     <dt>Architecture</dt><dd>Ports et adaptateurs, injection de dépendances, décisions documentées (ADR), tests automatisés</dd>
     <dt>Systèmes et réseaux</dt><dd>Windows, Linux · TCP/IP, modèle OSI · switchs, routeurs, points d'accès</dd>
@@ -169,6 +170,23 @@
 
 <section>
   <h2>Projets</h2>
+
+  <div class="projet phare">
+    <div class="date">2026</div>
+    <h3>Gestion hôtelière : PostgreSQL, assistant RAG et serveur MCP <span class="badge">code public</span></h3>
+    <div class="tech">Python · PostgreSQL (psycopg 3) · FastAPI · Ollama (qwen2.5, bge-m3) · MCP · pytest</div>
+    <p>Noyau d'un logiciel de gestion d'hôtel pour plusieurs postes simultanés : réservations sans double réservation garantie par la base, caisse avec reçus numérotés sans trou, paiements immuables et journal d'audit. Un assistant RAG local répond au personnel à partir des procédures internes en citant la section, et un serveur MCP en lecture seule permet à la direction d'interroger l'hôtel en langage naturel.</p>
+    <div class="resultats">
+      <span>55 tests automatisés</span>
+      <span>10 réservations simultanées : 1 acceptée</span>
+      <span>20 reçus simultanés sans trou</span>
+      <span>8 décisions documentées (ADR)</span>
+    </div>
+    <div class="actions">
+      <a href="https://github.com/joasmette/gestion-hoteliere">Code source et architecture</a>
+      <a href="gestion-hoteliere.html">Présentation du projet</a>
+    </div>
+  </div>
 
   <div class="projet phare">
     <div class="date">2026</div>
